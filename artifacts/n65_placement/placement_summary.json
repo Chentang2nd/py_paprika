@@ -1,0 +1,230 @@
+{
+  "engine": "py_paprika",
+  "version": "0.1.0",
+  "top_cell": "double_tail_comparator",
+  "mode": "hybrid",
+  "channel_spacing_nm": 800,
+  "total_instances": 12,
+  "placed_instances": 12,
+  "symmetry_axis_x_nm": 4830,
+  "core_bbox_nm": [
+    1000,
+    1000,
+    8660,
+    9890
+  ],
+  "core_width_nm": 7660,
+  "core_height_nm": 8890,
+  "core_area_um2": 68.0974,
+  "hpwl_nm": 47405,
+  "hpwl_um": 47.405,
+  "pr_validation": {
+    "rule": "all pch must be grouped; nch may be ungrouped",
+    "pass": true,
+    "missing_pch": [],
+    "ungrouped_nch": [],
+    "pch_count": 5,
+    "nch_count": 7,
+    "grouped_count": 12
+  },
+  "sa_report": {
+    "initial_cost": 1.161654,
+    "best_cost": 0.882734,
+    "initial_hpwl_nm": 51480,
+    "best_hpwl_nm": 47405,
+    "best_area_um2": 68.0974,
+    "temperature_steps": 17,
+    "total_moves": 408,
+    "accepted_moves": 134,
+    "noop_moves": 0,
+    "action_attempts": {
+      "swap_island": 106,
+      "rerote": 114,
+      "swap_hierarchy": 93,
+      "swap_island_normal": 95
+    },
+    "action_accepts": {
+      "swap_island": 26,
+      "rerote": 85,
+      "swap_hierarchy": 17,
+      "swap_island_normal": 6
+    }
+  },
+  "analytical_report": {
+    "optimizer": "Adam",
+    "iterations_run": 103,
+    "initial_lsewl": 49418.46,
+    "final_lsewl": 44262.65,
+    "initial_ovl_ratio": 0.0,
+    "final_ovl_ratio": 0.17422,
+    "initial_sym_err": 0.0,
+    "final_sym_err": 141.56,
+    "final_lambda_ovl": 1.2345,
+    "final_lambda_sym": 3.1748,
+    "legalized_hpwl_nm": 47245,
+    "legalized_area_um2": 72.3104,
+    "history_tail": [
+      {
+        "iter": 2.0,
+        "lsewl": 45479.67,
+        "ovl_ratio": 0.17422,
+        "sym_err_nm": 141.56,
+        "lambda_ovl": 1.0
+      },
+      {
+        "iter": 3.0,
+        "lsewl": 44535.61,
+        "ovl_ratio": 0.152,
+        "sym_err_nm": 669.55,
+        "lambda_ovl": 1.0152
+      },
+      {
+        "iter": 25.0,
+        "lsewl": 50028.37,
+        "ovl_ratio": 0.06517,
+        "sym_err_nm": 225.22,
+        "lambda_ovl": 1.0821
+      },
+      {
+        "iter": 50.0,
+        "lsewl": 48925.22,
+        "ovl_ratio": 0.0406,
+        "sym_err_nm": 75.21,
+        "lambda_ovl": 1.1533
+      },
+      {
+        "iter": 75.0,
+        "lsewl": 47978.11,
+        "ovl_ratio": 0.02346,
+        "sym_err_nm": 28.29,
+        "lambda_ovl": 1.2061
+      },
+      {
+        "iter": 100.0,
+        "lsewl": 47978.79,
+        "ovl_ratio": 0.01312,
+        "sym_err_nm": 8.96,
+        "lambda_ovl": 1.2321
+      }
+    ]
+  },
+  "post_placement": {
+    "nwell_count": 1,
+    "guard_ring_contacts": 186,
+    "total_post_polygons": 201
+  },
+  "verification": {
+    "total_instances": 12,
+    "placed_instances": 12,
+    "all_instances_on_mfg_grid": true,
+    "zero_device_overlaps": true,
+    "device_overlap_pairs": [],
+    "min_horizontal_channel_nm": 800,
+    "min_vertical_channel_nm": 800,
+    "symmetric_pairs_checked": 5,
+    "symmetric_pairs_passed": 5,
+    "all_sym_pairs_mirrored": true,
+    "max_sym_port_error_nm": 0,
+    "pair_audits": [
+      {
+        "left_inst": "M1",
+        "right_inst": "M2",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      },
+      {
+        "left_inst": "M3",
+        "right_inst": "M4",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      },
+      {
+        "left_inst": "M5",
+        "right_inst": "M6",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      },
+      {
+        "left_inst": "M7",
+        "right_inst": "M8",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      },
+      {
+        "left_inst": "M9",
+        "right_inst": "M10",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      }
+    ],
+    "well_separation_legal": true,
+    "pmos_od_enclosed_count": 25,
+    "pmos_od_unecovered_count": 0,
+    "nmos_od_in_nwell_count": 0,
+    "zero_pin_shorts_or_drc": true,
+    "inter_net_short_count": 0,
+    "metal_spacing_violation_count": 0,
+    "gp_gds_audit": {
+      "bytes": 22394,
+      "bytes_consumed": 22394,
+      "endlib": true,
+      "valid_endlib": true,
+      "error": null,
+      "boundary_count": 312,
+      "path_count": 0,
+      "text_count": 60,
+      "layer_record_counts": {
+        "75": 7,
+        "25": 17,
+        "26": 19,
+        "30": 60,
+        "31": 60,
+        "6": 60,
+        "17": 84,
+        "3": 5,
+        "131": 60
+      }
+    },
+    "pp_gds_audit": {
+      "bytes": 35258,
+      "bytes_consumed": 35258,
+      "endlib": true,
+      "valid_endlib": true,
+      "error": null,
+      "boundary_count": 513,
+      "path_count": 0,
+      "text_count": 60,
+      "layer_record_counts": {
+        "75": 7,
+        "25": 21,
+        "26": 19,
+        "30": 246,
+        "31": 64,
+        "6": 64,
+        "17": 84,
+        "3": 6,
+        "36": 2,
+        "131": 60
+      }
+    },
+    "gp_polygons_match_db": true
+  },
+  "artifacts": {
+    "gp_gds": "d:\\work\\Claud\\panda_native_colab\\py_paprika\\artifacts\\n65_placement\\double_tail_comparator.gp.gds",
+    "pp_gds": "d:\\work\\Claud\\panda_native_colab\\py_paprika\\artifacts\\n65_placement\\double_tail_comparator.pp.gds",
+    "gp_json": "d:\\work\\Claud\\panda_native_colab\\py_paprika\\artifacts\\n65_placement\\gp.json",
+    "pp_json": "d:\\work\\Claud\\panda_native_colab\\py_paprika\\artifacts\\n65_placement\\pp.json",
+    "db_size_information_json": "d:\\work\\Claud\\panda_native_colab\\py_paprika\\artifacts\\n65_placement\\db_size_information.json"
+  },
+  "runtime_sec": 0.5319
+}
